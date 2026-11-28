@@ -85,9 +85,9 @@ micro_wake_word:
     gain_factor: 4
   stop_after_detection: false
   models:
-    - model: https://github.com/OHF-Voice/micro-wake-word/releases/download/okay_nabu_20241226.3/okay_nabu.json
+    - model: http://192.168.0.2/ww/computer__de_v2.json
       # probability_cutoff: 0.8
-      id: okay_nabu
+      id: computer
     - model: https://raw.githubusercontent.com/formatBCE/Respeaker-ESPHome-integration/${satellite_core_ref}/microwakeword/models/v2/kenobi.json
       id: kenobi
     - model: hey_jarvis
