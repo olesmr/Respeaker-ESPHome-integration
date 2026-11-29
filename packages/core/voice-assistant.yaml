@@ -85,7 +85,7 @@ micro_wake_word:
     gain_factor: 4
   stop_after_detection: false
   models:
-    - model: https://raw.githubusercontent.com/olesmr/Respeaker-ESPHome-integration/refs/heads/main/microwakeword/models/v2/computer__de_v2.json
+    - model: https://raw.githubusercontent.com/olesmr/Respeaker-ESPHome-integration/${satellite_core_ref}/microwakeword/models/v2/computer__de_v2.json
       # probability_cutoff: 0.8
       id: okay_nabu
     - model: https://raw.githubusercontent.com/formatBCE/Respeaker-ESPHome-integration/${satellite_core_ref}/microwakeword/models/v2/kenobi.json
